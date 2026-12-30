@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>قطرة - اختبار</title>
+</head>
+<body style="font-family:sans-serif;text-align:center;padding:24px">
+  <h2>💧 قطرة - اختبار</h2>
+  <button id="qt-btn" type="button" style="font-size:18px;padding:10px 24px">جربي</button>
+  <p id="qt-msg">لسه ما ضغطتيش</p>
+  <script>
+  document.getElementById("qt-btn").onclick = function () {
+    var url = window.URL.createObjectURL(new Blob(["QATRA test"], {type: "text/plain"}));
+    var a = document.createElement("a");
+    a.href = url; a.download = "qatra-test.txt"; a.click();
+    window.URL.revokeObjectURL(url);
+    document.getElementById("qt-msg").textContent = "الجافاسكريبت شغال ✅";
+  };
+  </script>
+</body>
+</html>
